@@ -13,3 +13,22 @@
 .service-block h2{color:#092b55}.service-block .ad-grid img{width:100%;height:auto;display:block;border-radius:14px}.service-block .btn{margin-top:12px}
 .faq-list{max-width:950px;margin:28px auto}.faq-item{background:#fff;border:1px solid #dce6f1;border-radius:14px;margin:12px 0;overflow:hidden;box-shadow:0 8px 24px rgba(6,27,59,.05)}.faq-item summary{cursor:pointer;padding:19px 22px;font-weight:750;color:#092b55;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'+';float:right;color:#1675d1;font-size:1.35rem}.faq-item[open] summary:after{content:'−'}.faq-answer{padding:0 22px 20px;color:#44566d;line-height:1.75}
 .portfolio-images img{width:100%;height:auto;min-height:150px;object-fit:cover;border-radius:10px}.portfolio-card{overflow:hidden}.portfolio-card .btn{margin-top:10px}
+
+/* Header alignment: logo stays at the upper-left; navigation remains on the right. */
+.site-header{flex-direction:row!important;align-items:center!important;justify-content:space-between!important}.site-header .logo-link{justify-content:flex-start!important}.site-header .site-logo{width:clamp(110px,14vw,175px)!important;max-height:82px!important}.site-header .main-nav{margin-left:auto!important;justify-content:flex-end!important}
+.pricing-grid .card{display:flex;flex-direction:column}.pricing-grid .price{margin:.2rem 0 .65rem}.service-block>h3{color:var(--navy);margin:28px 0 10px;font-size:1.25rem}.service-block .card p{line-height:1.7}.service-block>p{line-height:1.8}
+
+
+/* Website and CCTV package presentation */
+.package-type{display:inline-block;margin:0 0 10px;padding:6px 10px;border-radius:6px;background:#e8f5fb;color:#075e91;font-size:.72rem;font-weight:850;letter-spacing:.08em}
+.website-package-grid .card,.cctv-package-grid .card{height:100%}
+.cctv-package-grid{align-items:stretch}
+.cctv-package ul{padding-left:20px;margin:14px 0;color:#3f4d63;line-height:1.7}
+.cctv-package li{padding-left:2px;margin:3px 0}
+.selling-message{font-weight:800;color:#075e91!important;font-size:1.02rem}
+.cctv-premium{border:1px solid rgba(8,127,152,.32);background:linear-gradient(160deg,#f4fcff,#fff 55%)}
+.quote-note{margin:24px 0;padding:18px 20px;border-left:4px solid #087f98;background:#eef8fb;border-radius:8px;color:#18324e;line-height:1.65}
+.footnote{font-size:.86rem;color:#64748b!important;line-height:1.6}
+@media(min-width:900px){.cctv-package-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:899px){.cctv-package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cctv-package-grid{grid-template-columns:1fr}}
